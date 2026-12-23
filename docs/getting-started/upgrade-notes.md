@@ -38,6 +38,10 @@ again after upgrading. The full technical change list is in the firmware's
 
 New in 2.4:
 
+- **[Collective curve](../configurator/tabs/rates.md#collective-curve)**:
+  separate positive and negative pitch end points, and points in between, per
+  rate profile. The default is a straight line, so nothing changes until you
+  edit it.
 - Spektrum **SRXL2 ESCs** (throttle and telemetry over one wire), and
   full-size Spektrum receivers such as the AR6610T.
 - FrSky **RPM and temperature sensors** over F.Bus/S.Port, and

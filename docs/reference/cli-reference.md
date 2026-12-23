@@ -529,6 +529,7 @@ These are part of the PID profile and differ per profile.
 | `pitch_response` | 0–250 | Pitch response time filter **[rates]** |
 | `yaw_response` | 0–250 | Yaw response time filter **[rates]** |
 | `collective_response` | 0–250 | Collective response time filter **[rates]** |
+| `collective_curve` | array[9], -100–100 | Collective at nine stick positions from full negative to full positive, in percent of the collective rate **[rates]** |
 | `cyclic_ring` | 0–250 | Cyclic ring limit **[rates]** |
 | `roll_level_expo` | 0–100 | Roll level-mode expo **[rates]** |
 | `pitch_level_expo` | 0–100 | Pitch level-mode expo **[rates]** |
