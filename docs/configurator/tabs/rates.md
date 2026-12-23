@@ -34,6 +34,39 @@ pirouette at full stick, then **Expo** for how calm it feels around centre.
 The **Rates Curves** chart plots each axis, and the **Rates Preview** model
 shows the result live as you move the sticks.
 
+## Collective Curve
+
+*New in 2.4.* Sets how much collective each stick position gives, with
+separate end points for positive and negative pitch. The curve is part of
+the rate profile.
+
+The nine points are evenly spaced from full negative to full positive stick,
+in percent. 100% is the **Collective** rate above, and the pitch each point
+gives is shown under it. Drag a point or type its value. The default is a
+straight line from -100% to 100%, which changes nothing.
+
+To set different end points:
+
+1. Set the **Collective** rate to the larger of the two pitches you want.
+2. Lower the first point (full negative stick) or the last point (full
+   positive stick) for the smaller side. With a rate of 12°, -75% gives -9°.
+3. Press **Straight lines** to space the points in between evenly.
+
+The middle point is the pitch at mid stick. Leave it at 0% unless you want
+pitch there.
+
+The curve is applied to the stick before Expo, so with Expo above 0 the
+points in between follow the expo curve too.
+
+!!! warning "Check with a pitch gauge"
+    The degrees shown are what the flight controller asks for. What the
+    blades do also depends on the collective calibration and limits on the
+    [Mixer](mixer.md) tab.
+
+!!! tip "Leave the radio's pitch curve linear"
+    A pitch curve in the radio is applied first, and this curve on top of
+    it. Use one of them.
+
 ## Cyclic Ring
 
 Limits combined roll + pitch input, so pushing the stick into a corner
