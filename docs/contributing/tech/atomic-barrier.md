@@ -50,7 +50,7 @@ e.g.
 warning "Please verify that ATOMIC_BARRIER works as intended"
 ```
 
-To perform the verification, proceed as per discusson on issue #167 which reads:
+To perform the verification, proceed as per discussion on issue #167 which reads:
 
 I hope it's enough to check that optimized-away variable still has cleanup code at end of scope.
 

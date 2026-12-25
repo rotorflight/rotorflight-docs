@@ -8,7 +8,7 @@ For a VS Code set-up, see [Debugging with VS Code and J-Link](hardware-debugging
 A guide for visual studio can be found here:
 http://visualgdb.com/tutorials/arm/st-link/
 
-This video is also helpful in understanding the proces:
+This video is also helpful in understanding the process:
 https://www.youtube.com/watch?v=kjvqySyNw20
 
 ## Hardware

@@ -54,7 +54,7 @@ the GPS system (current position, altitude etc.) based on the reference point. T
 (infrequently) during the flight, and is logged whenever it changes. 
 
 To allow "G" frames to continue be decoded in the event that an "H" update is dropped from the log, the "H" frame is
-logged periodically even if it has not changed (say, every 10 seconds). This caps the duration of unreadble "G" frames
+logged periodically even if it has not changed (say, every 10 seconds). This caps the duration of unreadable "G" frames
 that will result from a single missed "H" change.
 
 ### Slow frames: S
@@ -522,7 +522,7 @@ For an I-interval of 32, these are the resulting logging patterns at some differ
 
 #### Firmware type (optional)
 Because Blackbox records the internal flight controller state, the interpretation of the logged data will depend
-on knowing which flight controller recorded it. To accomodate this, the name of the flight controller should be recorded:
+on knowing which flight controller recorded it. To accommodate this, the name of the flight controller should be recorded:
 
 ```
 H Firmware type:Cleanflight
@@ -597,7 +597,7 @@ have been previously described in the log header (with Frame X name, etc. header
 capital letter to specify the type of frame (I, P, etc), which is immediately followed by the frame's field data. There
 is no frame length field, checksum, or trailer.
 
-The field data is encoded by taking an array of raw field data, computing the predictor for each field, subtrating this
+The field data is encoded by taking an array of raw field data, computing the predictor for each field, subtracting this
 predictor from the field, then applying the field encoders to each field in sequence to serialize them to the log.
 
 For example, imagine that we are encoding three fields in an intraframe, are using zero-predictors for each field (#0),

@@ -204,7 +204,7 @@ Each LED has one base function:
 * `S` - R`S`SSI level.
 * `L` - Battery `L`evel.
 
-And each LED can have one ore more overlays:
+And each LED can have one or more overlays:
 
 * `W` - `W`warnings.
 * `I` - `I`ndicator.
@@ -488,7 +488,7 @@ color 14 0,0,0
 color 15 0,0,0
 ```
 
-### Mode Colors Assignement
+### Mode Colors Assignment
 
 Mode Colors can be configured using the cli `mode_color` command.
 
