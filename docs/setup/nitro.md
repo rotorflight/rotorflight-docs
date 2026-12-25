@@ -91,5 +91,5 @@ Go to adjustments and search for Governor Idle Throttle
 
 ![](./img/idle-adjustment.png)
 
-Now on your radio add a channel (in this example ch7)  with a range from 1000us - 2000us and assing it to a slider or knob.
+Now on your radio add a channel (in this example ch7)  with a range from 1000us - 2000us and assign it to a slider or knob.
 

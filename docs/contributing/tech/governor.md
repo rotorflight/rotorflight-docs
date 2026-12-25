@@ -75,7 +75,7 @@ and represented as 0%-100% in the governor.
 
 ### Handover Throttle
 
-The handover throttle is a point in the active range, above which the governer
+The handover throttle is a point in the active range, above which the governor
 is allowed to operate. Throttle values below this point are considered _idle_.
 
 **Example** with a 25% handover point:
@@ -156,14 +156,14 @@ When TC is not active, another 3-position switch selects between IDLE/AUTO/RUN.
  ├┄┄┄┄┄┄┄┾━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━━━┿━━━━━━━━━━━━━━━━━━━━┽┄┄┄┄┄┄┄┤
 ```
 
-The ouput throttle for the IDLE and AUTO functions is set with the `gov_idle_throttle`
+The output throttle for the IDLE and AUTO functions is set with the `gov_idle_throttle`
 and `gov_auto_throttle` parameters.
 
 
 ## Output Throttle Settings
 
 The output throttle (servo/ESC) parameters: `min_throttle`, `max_throttle`, and
-`min_command` must be set properly for the correct governer operation.
+`min_command` must be set properly for the correct governor operation.
 
 The `min_throttle` and `max_throttle` set the _active range_ of the output throttle,
 corresponding to the 0%-100% range in the governor. Any throttle change within this
@@ -277,7 +277,7 @@ The input throttle was switched off while in the `ACTIVE` state. The motor is sp
 down. If the throttle is restored within `gov_throttle_hold_timeout`, a fast recovery
 is performed.
 
-This is a safeguard against an accidential Throttle Cut activation.
+This is a safeguard against an accidental Throttle Cut activation.
 
 #### State `SPOOLUP`
 
@@ -288,7 +288,7 @@ Once the target headspeed is reached, the governor moves to the `ACTIVE` state.
 
 #### State `RECOVERY`
 
-The governor is recoving from `FALLBACK` or `THROTTLE_HOLD`, i.e. going back to `ACTIVE`.
+The governor is recovering from `FALLBACK` or `THROTTLE_HOLD`, i.e. going back to `ACTIVE`.
 This is done with a much faster spoolup speed than in `SPOOLUP`, as the helicopter is
 likely airborne. The throttle change is limited by `gov_recovery time`.
 
@@ -314,7 +314,7 @@ Throttle is above _autorotation throttle_, but below _handover_, and autorotatio
 active. Similar to `THROTTLE_IDLE`, but the helicopter is expected to be airborne.
 If the throttle is returned, a fast `BAILOUT` is performed.
 
-After a succesful landing, the pilot is expected to disable autorotation by moving to
+After a successful landing, the pilot is expected to disable autorotation by moving to
 an idle throttle level, and proceed with a normal `SPOOLUP`.
 
 #### State `BAILOUT`

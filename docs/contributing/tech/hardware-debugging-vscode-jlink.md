@@ -98,7 +98,7 @@ This doc will guide you to set up Rotorflight firmware debugging in VSCode.
   ![VSCode Launch](img/VSCode-Launch.png)\
   VSCode will build, download and start a debug session.
   5. JLink by default only erases affected sections. Therefore, the configuration will preserve. In case you did
-  not pre-load board config in the prerequisite steps, you can still manually download it from [rotorflight-target (Flydragon V2)](https://github.com/rotorflight/rotorflight-targets/blob/master/configs/FDRC-FLYDRAGONF722_V2.config) and load it in cli.
+  not pre-load board config in the prerequisite steps, you can still manually download it from [rotorflight-target (Flydragon V2)](https://github.com/rotorflight/rotorflight-targets/blob/master/configs/FDRC-FLYDRAGON_V2.config) and load it in cli.
 
 ## Advanced debugging topic
 
