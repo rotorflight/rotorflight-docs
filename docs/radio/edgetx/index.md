@@ -16,12 +16,16 @@ If your radio and link support it, use **RFSuite**.
 
 === "Updater (recommended)"
 
-    1. Download the [RFSuite Updater](https://github.com/rotorflight/rotorflight-lua-edgetx-suite-updater/releases)
-       for Windows, macOS or Linux.
-    2. Connect the radio by USB and choose **USB Storage (SD)** on the radio.
-    3. Run the updater, choose the release track and language, and click
-       **Install / Update**. Your settings and custom themes are kept.
-    4. Eject the drive and unplug.
+    1. Connect the radio by USB and choose **USB Storage (SD)** on the radio.
+    2. Open the [Radio Updater](https://radio-updater.rotorflight.org/) in Chrome,
+       Edge or Opera, or start its
+       [desktop app](https://github.com/rotorflight/radio-updater/releases).
+    3. Click **Choose radio card** and select the top folder of the radio's
+       drive. The desktop app lists the cards it finds instead.
+    4. Make sure **RFSuite for EdgeTX** is ticked, choose the version and
+       language, and click **Install selected packages**. Your settings and
+       custom themes are kept.
+    5. Eject the drive, unplug and restart the radio.
 
 === "Manually"
 
