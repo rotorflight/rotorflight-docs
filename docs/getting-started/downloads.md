@@ -55,13 +55,28 @@ controller over the telemetry link, and add dashboards and voice callouts.
 
 | Radio | Suite | Download |
 | --- | --- | --- |
-| FrSky Ethos | Rotorflight Lua Ethos Suite | [Releases](https://github.com/rotorflight/rotorflight-lua-ethos-suite/releases/latest), or the [Ethos Suite Updater](https://github.com/rotorflight/rotorflight-lua-ethos-suite-updater/releases) |
-| EdgeTX 2.11+ (colour screen, CRSF/ELRS) | RFSuite for EdgeTX | [Releases](https://github.com/rotorflight/rotorflight-lua-edgetx-suite/releases), or the [EdgeTX Suite Updater](https://github.com/rotorflight/rotorflight-lua-edgetx-suite-updater/releases) |
+| FrSky Ethos | Rotorflight Lua Ethos Suite | [Releases](https://github.com/rotorflight/rotorflight-lua-ethos-suite/releases/latest) |
+| EdgeTX 2.11+ (colour screen, CRSF/ELRS) | RFSuite for EdgeTX | [Releases](https://github.com/rotorflight/rotorflight-lua-edgetx-suite/releases) |
 | EdgeTX / OpenTX (older or black-and-white radios) | Classic Lua scripts | [Releases](https://github.com/rotorflight/rotorflight-lua-scripts/releases/latest) |
 
-The updaters are desktop apps that detect the radio over USB, download the
-release in your language and install it while keeping your settings. See
-[Radio & Lua](../radio/index.md) for setup.
+The easiest way to install or update them on an Ethos or EdgeTX radio is the
+**Rotorflight Radio Updater**. It checks the download, installs it on the
+radio's card and keeps your settings.
+
+=== "Web (no install)"
+
+    Open **[radio-updater.rotorflight.org](https://radio-updater.rotorflight.org/)** in a
+    Chromium-based browser (Chrome, Edge or Opera) on a computer. In a
+    browser that cannot write to the card, such as Firefox, the page offers
+    the checked zip to unpack by hand.
+
+=== "Desktop"
+
+    Download the app for Windows, macOS or Linux from the
+    [updater's releases page](https://github.com/rotorflight/radio-updater/releases),
+    unzip it and start it. It finds the radio's card by itself.
+
+See [Radio & Lua](../radio/index.md) for setup.
 
 ## Firmware
 
