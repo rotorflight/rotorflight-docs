@@ -42,7 +42,7 @@ adds:
        internal storage, flash storage. The desktop app lists the cards it
        finds instead.
     5. Make sure **RFSuite for Ethos** is ticked, choose the version and
-       language, and click **Install selected packages**. Your settings are
+       language, and click **Install selection**. Your settings are
        kept.
     6. Eject the drive and unplug.
 

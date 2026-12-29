@@ -23,7 +23,7 @@ If your radio and link support it, use **RFSuite**.
     3. Click **Choose radio card** and select the top folder of the radio's
        drive. The desktop app lists the cards it finds instead.
     4. Make sure **RFSuite for EdgeTX** is ticked, choose the version and
-       language, and click **Install selected packages**. Your settings and
+       language, and click **Install selection**. Your settings and
        custom themes are kept.
     5. Eject the drive, unplug and restart the radio.
 
