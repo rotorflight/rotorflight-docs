@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -49,7 +49,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -4465,10 +4465,21 @@ runs the suite in your browser, against a simulated helicopter.</p>
 <div class="tabbed-content">
 <div class="tabbed-block">
 <ol>
-<li>Download the <a href="https://github.com/rotorflight/rotorflight-lua-ethos-suite-updater/releases">RFSuite Updater</a>
-   for Windows, macOS or Linux.</li>
 <li>Connect the radio to the computer by USB.</li>
-<li>Run the updater, choose the release and language, and install.</li>
+<li>Open the <a href="https://radio-updater.rotorflight.org/">Radio Updater</a> in Chrome,
+   Edge or Opera, or start its
+   <a href="https://github.com/rotorflight/radio-updater/releases">desktop app</a>, and
+   select the <strong>Ethos</strong> tab.</li>
+<li>Click <strong>Switch Ethos to storage mode</strong>, or choose storage mode on the
+   radio, and wait for the radio's drive to appear.</li>
+<li>Click <strong>Choose radio card</strong> and select that drive. If several appear,
+   take the first with a <code>scripts</code> folder in this order: SD card,
+   internal storage, flash storage. The desktop app lists the cards it
+   finds instead.</li>
+<li>Make sure <strong>RFSuite for Ethos</strong> is ticked, choose the version and
+   language, and click <strong>Install selection</strong>. Your settings are
+   kept.</li>
+<li>Eject the drive and unplug.</li>
 </ol>
 </div>
 <div class="tabbed-block">
@@ -4635,7 +4646,7 @@ runs the suite in your browser, against a simulated helicopter.</p>
       <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.indexes", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.action.edit", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"default": "stable", "provider": "mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../javascripts/gear-calc.js"></script>
       
