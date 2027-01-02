@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -49,7 +49,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -4864,12 +4864,12 @@ controller over the telemetry link, and add dashboards and voice callouts.</p>
 <tr>
 <td>FrSky Ethos</td>
 <td>Rotorflight Lua Ethos Suite</td>
-<td><a href="https://github.com/rotorflight/rotorflight-lua-ethos-suite/releases/latest">Releases</a>, or the <a href="https://github.com/rotorflight/rotorflight-lua-ethos-suite-updater/releases">Ethos Suite Updater</a></td>
+<td><a href="https://github.com/rotorflight/rotorflight-lua-ethos-suite/releases/latest">Releases</a></td>
 </tr>
 <tr>
 <td>EdgeTX 2.11+ (colour screen, CRSF/ELRS)</td>
 <td>RFSuite for EdgeTX</td>
-<td><a href="https://github.com/rotorflight/rotorflight-lua-edgetx-suite/releases">Releases</a>, or the <a href="https://github.com/rotorflight/rotorflight-lua-edgetx-suite-updater/releases">EdgeTX Suite Updater</a></td>
+<td><a href="https://github.com/rotorflight/rotorflight-lua-edgetx-suite/releases">Releases</a></td>
 </tr>
 <tr>
 <td>EdgeTX / OpenTX (older or black-and-white radios)</td>
@@ -4878,9 +4878,25 @@ controller over the telemetry link, and add dashboards and voice callouts.</p>
 </tr>
 </tbody>
 </table>
-<p>The updaters are desktop apps that detect the radio over USB, download the
-release in your language and install it while keeping your settings. See
-<a href="../../radio/">Radio &amp; Lua</a> for setup.</p>
+<p>The easiest way to install or update them on an Ethos or EdgeTX radio is the
+<strong>Rotorflight Radio Updater</strong>. It checks the download, installs it on the
+radio's card and keeps your settings.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">Web (no install)</label><label for="__tabbed_2_2">Desktop</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Open <strong><a href="https://radio-updater.rotorflight.org/">radio-updater.rotorflight.org</a></strong> in a
+Chromium-based browser (Chrome, Edge or Opera) on a computer. In a
+browser that cannot write to the card, such as Firefox, the page offers
+the checked zip to unpack by hand.</p>
+</div>
+<div class="tabbed-block">
+<p>Download the app for Windows, macOS or Linux from the
+<a href="https://github.com/rotorflight/radio-updater/releases">updater's releases page</a>,
+unzip it and start it. It finds the radio's card by itself.</p>
+</div>
+</div>
+</div>
+<p>See <a href="../../radio/">Radio &amp; Lua</a> for setup.</p>
 <h2 id="firmware">Firmware<a class="headerlink" href="#firmware" title="Permanent link">&para;</a></h2>
 <p>You don't normally download firmware by hand: the Configurator's
 <a href="../flashing-the-firmware/">Firmware Flasher</a> fetches the right build for
