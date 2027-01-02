@@ -76,3 +76,6 @@ python tools/gen_telemetry_sensors.py <rotorflight-firmware> <rotorflight-config
 
 They write [CLI Settings](../reference/cli-settings.md) and the sensor table
 on [Telemetry Sensors](../reference/telemetry.md).
+
+The CLI settings generator also reads the release tags: run `git fetch --tags`
+in the firmware checkout first.
