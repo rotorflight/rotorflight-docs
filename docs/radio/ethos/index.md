@@ -30,10 +30,21 @@ adds:
 
 === "Updater (recommended)"
 
-    1. Download the [RFSuite Updater](https://github.com/rotorflight/rotorflight-lua-ethos-suite-updater/releases)
-       for Windows, macOS or Linux.
-    2. Connect the radio to the computer by USB.
-    3. Run the updater, choose the release and language, and install.
+    1. Connect the radio to the computer by USB.
+    2. Open the [Radio Updater](https://radio-updater.rotorflight.org/) in Chrome,
+       Edge or Opera, or start its
+       [desktop app](https://github.com/rotorflight/radio-updater/releases), and
+       select the **Ethos** tab.
+    3. Click **Switch Ethos to storage mode**, or choose storage mode on the
+       radio, and wait for the radio's drive to appear.
+    4. Click **Choose radio card** and select that drive. If several appear,
+       take the first with a `scripts` folder in this order: SD card,
+       internal storage, flash storage. The desktop app lists the cards it
+       finds instead.
+    5. Make sure **RFSuite for Ethos** is ticked, choose the version and
+       language, and click **Install selection**. Your settings are
+       kept.
+    6. Eject the drive and unplug.
 
 === "Ethos Suite"
 
